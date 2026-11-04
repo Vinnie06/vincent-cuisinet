@@ -1,0 +1,19 @@
+# Variables d'environnement et secrets
+.env
+.env.*
+*.key
+*.pem
+secrets.*
+
+# Fichiers système OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Dépendances et dossiers de build éventuels
+node_modules/
+__pycache__/
+*.pyc
+*.log
+.vercel/
+serve_portfolio.py

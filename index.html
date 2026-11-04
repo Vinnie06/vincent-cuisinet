@@ -1,0 +1,1303 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vincent CUISINET — Développeur d’applications | Automatisation | IA | No-code / Low-code</title>
+  <meta name="description" content="Portfolio professionnel de Vincent CUISINET (Paimpol, Bretagne) — En reconversion après 25 ans en maintenance industrielle vers le développement d’applications, l’automatisation, l’IA et le No-Code / Low-Code. Découvrez mes projets : Val d'Europe Prestige Driver, Fixit-Vinnie, Jarvis, Audio-guide VTC et La Cité des Nuages." />
+  <meta name="author" content="Vincent CUISINET" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph / LinkedIn / Partage -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="fr_FR" />
+  <meta property="og:title" content="Vincent CUISINET — Développeur d’applications | Automatisation | IA | No-code / Low-code" />
+  <meta property="og:description" content="Portfolio professionnel et études de cas : Val d'Europe Prestige Driver, Fixit-Vinnie, Jarvis, Audio-guide VTC, La Cité des Nuages." />
+  <meta property="og:image" content="assets/images/pdf1_img1.jpg" />
+
+  <!-- Favicon SVG intégré -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f172a'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%2338bdf8' font-family='Arial,sans-serif' font-weight='800' font-size='26'%3EVC%3C/text%3E%3C/svg%3E" />
+
+  <style>
+    :root {
+      --bg: #ffffff;
+      --bg-soft: #f8fafc;
+      --bg-card: #ffffff;
+      --text-main: #1e293b;
+      --text-muted: #475569;
+      --border: #e2e8f0;
+      --accent: #0284c7;
+      --accent-dark: #0369a1;
+      --accent-soft: #e0f2fe;
+      --badge-bg: #f1f5f9;
+      --shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+      --radius: 12px;
+      --max-w: 920px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text-main);
+      line-height: 1.65;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Barre de navigation sobre et sticky */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .topbar-inner {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0.75rem 1.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      font-weight: 800;
+      font-size: 1.05rem;
+      color: var(--text-main);
+      text-decoration: none;
+      letter-spacing: -0.01em;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 1.15rem;
+      flex-wrap: wrap;
+    }
+
+    .nav-links a {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 500;
+      transition: color 0.15s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--accent);
+    }
+
+    /* Conteneur principal style Notion épuré */
+    .container {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 2rem 1.25rem 4rem;
+    }
+
+    .hero-banner {
+      width: 100%;
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      margin-bottom: 2rem;
+      background: #070d19;
+    }
+
+    .hero-banner img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    h1 {
+      font-size: clamp(2rem, 4vw, 2.65rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 1rem;
+      color: #0f172a;
+    }
+
+    h2 {
+      font-size: clamp(1.45rem, 2.8vw, 1.85rem);
+      font-weight: 700;
+      letter-spacing: -0.015em;
+      margin-top: 2.75rem;
+      margin-bottom: 1rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 1px solid var(--border);
+      color: #0f172a;
+    }
+
+    h3 {
+      font-size: 1.2rem;
+      font-weight: 700;
+      margin-top: 1.35rem;
+      margin-bottom: 0.5rem;
+      color: #0f172a;
+    }
+
+    p {
+      margin-bottom: 0.9rem;
+      color: var(--text-main);
+    }
+
+    .intro-highlights {
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.25rem 1.5rem;
+      margin-bottom: 1.35rem;
+    }
+
+    .intro-highlights p {
+      margin-bottom: 0.55rem;
+      font-weight: 500;
+    }
+
+    .intro-highlights p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul.clean-list {
+      list-style: disc;
+      padding-left: 1.5rem;
+      margin-bottom: 1rem;
+    }
+
+    ul.clean-list li {
+      margin-bottom: 0.35rem;
+    }
+
+    .check-list {
+      list-style: none;
+      padding-left: 0;
+      margin-bottom: 1rem;
+    }
+
+    .check-list li {
+      margin-bottom: 0.45rem;
+    }
+
+    /* Certificat Alegria */
+    .cert-figure {
+      margin: 1.5rem 0;
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+      max-width: 680px;
+    }
+
+    .cert-figure img {
+      width: 100%;
+      height: auto;
+      display: block;
+      cursor: zoom-in;
+    }
+
+    /* Grille Compétences */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1.15rem;
+      margin-top: 1rem;
+    }
+
+    .skill-card {
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.15rem 1.25rem;
+    }
+
+    .skill-card h3 {
+      margin-top: 0;
+      font-size: 1.05rem;
+      margin-bottom: 0.65rem;
+      color: #0f172a;
+    }
+
+    .skill-card ul {
+      list-style: disc;
+      padding-left: 1.25rem;
+    }
+
+    .skill-card li {
+      margin-bottom: 0.25rem;
+      font-size: 0.95rem;
+    }
+
+    /* Cartes des 5 Projets (Ordre strict 1 à 5) */
+    .projects-list {
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+      margin-top: 1.25rem;
+    }
+
+    .project-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .project-card:hover {
+      box-shadow: 0 8px 28px rgba(15, 23, 42, 0.1);
+    }
+
+    .project-media {
+      background: #0b1120;
+      border-bottom: 1px solid var(--border);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .project-media img {
+      width: 100%;
+      max-height: 440px;
+      object-fit: cover;
+      object-position: top center;
+      display: block;
+      cursor: zoom-in;
+    }
+
+    .project-order-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      background: var(--accent-soft);
+      color: var(--accent-dark);
+      font-weight: 700;
+      font-size: 0.82rem;
+      padding: 0.25rem 0.7rem;
+      border-radius: 999px;
+      margin-bottom: 0.5rem;
+    }
+
+    .project-status-badge {
+      display: inline-flex;
+      align-items: center;
+      background: var(--badge-bg);
+      color: var(--text-muted);
+      font-weight: 600;
+      font-size: 0.8rem;
+      padding: 0.25rem 0.65rem;
+      border-radius: 999px;
+      margin-left: 0.4rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .project-body {
+      padding: 1.5rem;
+    }
+
+    .project-body h3 {
+      margin-top: 0.2rem;
+      font-size: 1.4rem;
+      margin-bottom: 0.65rem;
+    }
+
+    .project-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      margin: 0.9rem 0 1.2rem;
+    }
+
+    .tag {
+      background: var(--badge-bg);
+      border: 1px solid var(--border);
+      color: var(--text-main);
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 0.22rem 0.65rem;
+      border-radius: 6px;
+    }
+
+    .project-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      align-items: center;
+      margin-top: 1rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.6rem 1.1rem;
+      border-radius: 8px;
+      font-size: 0.93rem;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: all 0.15s ease;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #ffffff;
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-dark);
+    }
+
+    .btn-outline {
+      background: #ffffff;
+      color: var(--text-main);
+      border-color: var(--border);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      background: var(--bg-soft);
+    }
+
+    /* Section Études de cas (liste directe fidèle à la page 7) */
+    .case-studies-box {
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.35rem 1.5rem;
+      margin-top: 1rem;
+    }
+
+    .case-studies-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    .case-studies-list li {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      padding: 0.65rem 0.85rem;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+    }
+
+    .case-study-link {
+      font-weight: 600;
+      color: var(--text-main);
+      text-decoration: underline;
+      cursor: pointer;
+      background: none;
+      border: none;
+      font-size: 1rem;
+      text-align: left;
+    }
+
+    .case-study-link:hover {
+      color: var(--accent);
+    }
+
+    /* Contact */
+    .contact-card {
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.5rem;
+      margin-top: 1rem;
+    }
+
+    .contact-card p {
+      margin-bottom: 0.5rem;
+    }
+
+    .contact-card a {
+      color: var(--accent-dark);
+      font-weight: 600;
+      text-decoration: underline;
+    }
+
+    footer {
+      margin-top: 3.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+
+    /* Modale Étude de cas complète */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.72);
+      backdrop-filter: blur(4px);
+      z-index: 1000;
+      display: none;
+      align-items: flex-start;
+      justify-content: center;
+      padding: 2rem 1rem;
+      overflow-y: auto;
+    }
+
+    .modal-backdrop.active {
+      display: flex;
+    }
+
+    .modal-dialog {
+      background: #ffffff;
+      width: 100%;
+      max-width: 880px;
+      border-radius: 14px;
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.35);
+      overflow: hidden;
+      margin: auto 0;
+    }
+
+    .modal-header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: #ffffff;
+      border-bottom: 1px solid var(--border);
+      padding: 1rem 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .modal-header h2 {
+      margin: 0;
+      padding: 0;
+      border: none;
+      font-size: 1.3rem;
+    }
+
+    .modal-close {
+      background: var(--badge-bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.45rem 0.85rem;
+      font-weight: 700;
+      cursor: pointer;
+      color: var(--text-main);
+    }
+
+    .modal-close:hover {
+      background: #e2e8f0;
+    }
+
+    .modal-content {
+      padding: 1.75rem 1.5rem 2.25rem;
+    }
+
+    .modal-content h3 {
+      margin-top: 1.75rem;
+      margin-bottom: 0.65rem;
+      padding-bottom: 0.35rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .modal-content h3:first-child {
+      margin-top: 0;
+    }
+
+    .modal-gallery {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+      margin: 1.25rem 0;
+    }
+
+    .modal-figure {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+      background: #0f172a;
+    }
+
+    .modal-figure figcaption {
+      background: var(--bg-soft);
+      color: var(--text-main);
+      padding: 0.65rem 1rem;
+      font-weight: 600;
+      font-size: 0.92rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .modal-figure img {
+      width: 100%;
+      height: auto;
+      display: block;
+      cursor: zoom-in;
+    }
+
+    /* Lightbox image plein écran */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.92);
+      z-index: 2000;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 1.5rem;
+      cursor: zoom-out;
+    }
+
+    .lightbox.active {
+      display: flex;
+    }
+
+    .lightbox img {
+      max-width: 96vw;
+      max-height: 92vh;
+      border-radius: 8px;
+      box-shadow: 0 12px 40px rgba(0, 0, 0, 0.5);
+    }
+
+    @media (max-width: 640px) {
+      .container {
+        padding: 1.25rem 1rem 3rem;
+      }
+      .project-body {
+        padding: 1.15rem;
+      }
+      .project-actions {
+        flex-direction: column;
+        align-items: stretch;
+      }
+      .btn {
+        justify-content: center;
+      }
+      .modal-header {
+        padding: 0.85rem 1rem;
+      }
+      .modal-content {
+        padding: 1.25rem 1rem 1.75rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation principale -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="#top" class="brand">Vincent CUISINET</a>
+      <nav class="nav-links" aria-label="Navigation principale">
+        <a href="#qui-suis-je">Qui suis-je ?</a>
+        <a href="#formations">Certifications</a>
+        <a href="#competences">Compétences</a>
+        <a href="#projets">Projets</a>
+        <a href="#services">Services</a>
+        <a href="#etudes-de-cas">Études de cas</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+
+    <!-- Bannière originale du portfolio -->
+    <div class="hero-banner">
+      <img src="assets/images/pdf1_img1.jpg" alt="Automatisez vos tâches avec l'IA | Gagnez du temps dès aujourd'hui !" />
+    </div>
+
+    <!-- En-tête et présentation -->
+    <section aria-labelledby="titre-principal">
+      <h1 id="titre-principal">Vincent CUISINET</h1>
+
+      <div class="intro-highlights">
+        <p>📍 Paimpol, Bretagne</p>
+        <p>🎯 En reconversion professionnelle vers l’IA, l’automatisation et le développement No-Code</p>
+        <p>🚀 Ouvert aux opportunités en entreprise et aux projets entrepreneuriaux</p>
+      </div>
+
+      <p>Après 25 ans d’expérience en maintenance industrielle, je me reconvertis vers les métiers de l’intelligence artificielle, de l’automatisation et du développement no-code.</p>
+      <p>Je conçois des solutions numériques permettant aux PME et indépendants d’automatiser leurs tâches, améliorer leur productivité et moderniser leurs outils grâce à l’IA.</p>
+      <p>Je maîtrise notamment Make, n8n, Airtable, Softr, Notion, ElevenLabs, Veed, PixVerse et différents outils d’IA générative.</p>
+      <p>Mon objectif est d’intégrer une entreprise innovante ou de créer ma propre activité spécialisée dans l’IA et l’automatisation.</p>
+    </section>
+
+    <!-- Qui suis-je ? -->
+    <section id="qui-suis-je" aria-labelledby="titre-qui-suis-je">
+      <h2 id="titre-qui-suis-je">Qui suis-je ?</h2>
+      <p>Je suis un professionnel de la maintenance industrielle en reconversion vers l’intelligence artificielle, l’automatisation et le développement no-code.</p>
+      <p>Au cours de ma carrière, j’ai développé de solides compétences en analyse, diagnostic, résolution de problèmes et amélioration continue.</p>
+      <p>Aujourd’hui, j’applique cette approche méthodique à la création de solutions numériques modernes combinant intelligence artificielle, automatisation et outils no-code.</p>
+      <p>Mon objectif est d’aider les entreprises à simplifier leurs processus, gagner du temps et améliorer leur efficacité grâce aux nouvelles technologies.</p>
+    </section>
+
+    <!-- Certifications et formations -->
+    <section id="formations" aria-labelledby="titre-formations">
+      <h2 id="titre-formations">🎓 Certifications et formations</h2>
+      <p><strong>RNCP Développeur IA No-Code (en cours)</strong></p>
+      <p>Formation en automatisation et intelligence artificielle appliquée aux entreprises.</p>
+
+      <h3>Compétences développées :</h3>
+      <ul class="clean-list">
+        <li>Automatisation de processus</li>
+        <li>Création d’applications no-code</li>
+        <li>Conception de workflows IA</li>
+        <li>Intégration de services tiers</li>
+        <li>Gestion de projets numériques</li>
+      </ul>
+
+      <h3>Outils maîtrisés :</h3>
+      <ul class="clean-list">
+        <li>Make</li>
+        <li>n8n</li>
+        <li>Airtable</li>
+        <li>Softr</li>
+        <li>Notion</li>
+        <li>Vercel</li>
+        <li>Supabase</li>
+        <li>ElevenLabs</li>
+        <li>Veed</li>
+        <li>Google Flow</li>
+        <li>PixVerse</li>
+      </ul>
+
+      <figure class="cert-figure">
+        <img src="assets/images/pdf1_img2.jpg" alt="Certificat de réussite Alegria.academy — AI & NoCode Starter Program (40 heures) — Vincent CUISINET" onclick="openLightbox(this.src, this.alt)" loading="lazy" />
+      </figure>
+    </section>
+
+    <!-- Compétences -->
+    <section id="competences" aria-labelledby="titre-competences">
+      <h2 id="titre-competences">🛠️ Compétences</h2>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <h3>🔹 Automatisation</h3>
+          <ul>
+            <li>Make</li>
+            <li>n8n</li>
+            <li>Webhooks</li>
+            <li>APIs</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <h3>🔹 No-Code</h3>
+          <ul>
+            <li>Airtable</li>
+            <li>Softr</li>
+            <li>Notion</li>
+            <li>Vercel</li>
+            <li>Whimsical</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <h3>🔹 Intelligence Artificielle</h3>
+          <ul>
+            <li>ChatGPT</li>
+            <li>ElevenLabs</li>
+            <li>Google Flow</li>
+            <li>PixVerse</li>
+            <li>Veed</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <h3>🔹 Création numérique</h3>
+          <ul>
+            <li>Applications Web</li>
+            <li>Assistants IA</li>
+            <li>Blogs automatisés</li>
+            <li>Audio IA</li>
+            <li>Vidéo IA</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projets & Réalisations (Ordre strict : 1 à 5, sans DEVVCIA) -->
+    <section id="projets" aria-labelledby="titre-projets">
+      <h2 id="titre-projets">💼 Réalisations professionnelles &amp; Projets</h2>
+
+      <div class="projects-list">
+
+        <!-- PROJET 1 : Valdeuropeprestigedriver -->
+        <article class="project-card" id="projet-1">
+          <div class="project-media">
+            <img src="assets/images/pdf2_img1.jpg" alt="Val d'Europe Prestige Driver — Plateforme VTC Premium" onclick="openLightbox(this.src, this.alt)" loading="lazy" />
+          </div>
+          <div class="project-body">
+            <span class="project-order-badge">1. Valdeuropeprestigedriver</span>
+            <span class="project-status-badge">En production</span>
+            <h3>🚖 Val d’Europe Prestige Driver</h3>
+            <p>Application développée pour présenter et valoriser une activité de transport VTC premium. L’objectif du projet était de concevoir une présence numérique moderne, professionnelle et évolutive afin de mettre en valeur les services proposés, faciliter la relation client et soutenir le développement commercial de l’activité.</p>
+            <div class="project-tags">
+              <span class="tag">Lovable</span>
+              <span class="tag">Vercel</span>
+              <span class="tag">Supabase</span>
+              <span class="tag">Stripe</span>
+              <span class="tag">Brevo</span>
+              <span class="tag">Google Ads</span>
+            </div>
+            <div class="project-actions">
+              <button type="button" class="btn btn-primary" onclick="openCaseStudy('vdpd')">🔗 Étude de cas complète</button>
+              <a href="https://www.valdeuropeprestigedriver.fr" target="_blank" rel="noopener noreferrer" class="btn btn-outline">🌐 https://www.valdeuropeprestigedriver.fr</a>
+              <a href="assets/pdfs/2-Etude-de-cas-Valdeuropeprestigedriver.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline">📄 PDF</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJET 2 : Fixit-Vinnie -->
+        <article class="project-card" id="projet-2">
+          <div class="project-media">
+            <img src="assets/images/pdf3_img1.jpg" alt="Fixit-Vinnie — Plateforme de génération et publication automatisée de contenus IA" onclick="openLightbox(this.src, this.alt)" loading="lazy" />
+          </div>
+          <div class="project-body">
+            <span class="project-order-badge">2. Fixit-Vinnie</span>
+            <span class="project-status-badge">En production</span>
+            <h3>🤖 Fixit-Vinnie</h3>
+            <p>Plateforme de génération et de publication automatisée de contenus assistée par intelligence artificielle. Fixit-Vinnie est un blog technique automatisé dédié au dépannage, à la maintenance et aux solutions pratiques pour le grand public, démontrant comment l’IA, l’automatisation et les technologies web modernes collaborent pour produire, contrôler et publier automatiquement du contenu de qualité.</p>
+            <div class="project-tags">
+              <span class="tag">Google Gemini 2.5 Flash</span>
+              <span class="tag">Python</span>
+              <span class="tag">ArticleControlAgent</span>
+              <span class="tag">HTML5 / JS / Tailwind CSS</span>
+              <span class="tag">GitHub</span>
+              <span class="tag">Vercel</span>
+              <span class="tag">Synology NAS</span>
+            </div>
+            <div class="project-actions">
+              <button type="button" class="btn btn-primary" onclick="openCaseStudy('fixit')">🔗 Étude de cas complète</button>
+              <a href="https://vinnie.vercel.app" target="_blank" rel="noopener noreferrer" class="btn btn-outline">🌐 https://vinnie.vercel.app</a>
+              <a href="assets/pdfs/3-Etude-de-cas-Fixit-Vinnie.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline">📄 PDF</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJET 3 : Jarvis -->
+        <article class="project-card" id="projet-3">
+          <div class="project-media">
+            <img src="assets/images/pdf4_img1.jpg" alt="Jarvis — Assistant IA multimodal et orchestration" onclick="openLightbox(this.src, this.alt)" loading="lazy" />
+          </div>
+          <div class="project-body">
+            <span class="project-order-badge">3. Jarvis</span>
+            <span class="project-status-badge">Contribution Open Source</span>
+            <h3>🤖 Jarvis</h3>
+            <p>Assistant IA personnel multimodal open source personnalisé et enrichi afin de répondre à mes besoins en automatisation, gestion de projets, interaction vocale et orchestration de plusieurs modèles d’intelligence artificielle (Gemini, Claude, GPT).</p>
+            <div class="project-tags">
+              <span class="tag">Agents IA</span>
+              <span class="tag">Orchestration Multimodale</span>
+              <span class="tag">Gemini / Claude / GPT</span>
+              <span class="tag">Automatisation</span>
+              <span class="tag">Antigravity</span>
+            </div>
+            <div class="project-actions">
+              <button type="button" class="btn btn-primary" onclick="openCaseStudy('jarvis')">🔗 Étude de cas complète</button>
+              <a href="assets/pdfs/4-Etude-de-cas-Jarvis.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline">📄 PDF</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJET 4 : Audio-guide VTC -->
+        <article class="project-card" id="projet-4">
+          <div class="project-body">
+            <span class="project-order-badge">4. Audio-guide VTC</span>
+            <span class="project-status-badge">Prototype fonctionnel (en cours de développement avancé)</span>
+            <h3>🎧 Audio-guide VTC</h3>
+            <p>Application mobile conçue pour enrichir l’expérience des passagers durant leurs trajets en VTC grâce à des capsules audio culturelles et touristiques déclenchées automatiquement en fonction de la position GPS du véhicule.</p>
+            <div class="project-tags">
+              <span class="tag">React Native</span>
+              <span class="tag">Expo SDK</span>
+              <span class="tag">TypeScript</span>
+              <span class="tag">Leaflet / Google Maps SDK</span>
+              <span class="tag">Geofencing / Haversine</span>
+              <span class="tag">Supabase / PostgreSQL</span>
+              <span class="tag">Expo Speech / ElevenLabs</span>
+            </div>
+            <div class="project-actions">
+              <button type="button" class="btn btn-primary" onclick="openCaseStudy('audioguide')">🔗 Étude de cas complète</button>
+              <a href="assets/pdfs/5-Etude-de-cas-AudioGuide-VTC.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline">📄 PDF</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJET 5 : La Cité des Nuages -->
+        <article class="project-card" id="projet-5">
+          <div class="project-media">
+            <img src="assets/images/pdf6_img1.jpg" alt="La Cité des Nuages — Jeu de plateformes Roblox Studio et scripts Luau" onclick="openLightbox(this.src, this.alt)" loading="lazy" />
+          </div>
+          <div class="project-body">
+            <span class="project-order-badge">5. La Cité des Nuages</span>
+            <span class="project-status-badge">Projet familial en cours de développement</span>
+            <h3>🎮 La Cité des Nuages</h3>
+            <p>Jeu de plateformes développé sur Roblox Studio dans le cadre d’un projet familial réalisé avec mes enfants. Le concept repose sur une progression à travers différents niveaux composés de parcours et d’obstacles (24 premiers niveaux actuellement fonctionnels, interfaces utilisateur et scripts Luau).</p>
+            <div class="project-tags">
+              <span class="tag">Roblox Studio</span>
+              <span class="tag">Luau</span>
+              <span class="tag">Level Design (24 niveaux)</span>
+              <span class="tag">Interface Utilisateur (UI)</span>
+            </div>
+            <div class="project-actions">
+              <button type="button" class="btn btn-primary" onclick="openCaseStudy('nuages')">🔗 Étude de cas complète</button>
+              <a href="assets/pdfs/6-Etude-de-cas-La-Cite-des-Nuages.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline">📄 PDF</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" aria-labelledby="titre-services">
+      <h2 id="titre-services">🛠️ Services</h2>
+      <ul class="check-list">
+        <li>✅ Automatisation de tâches avec Make et n8n</li>
+        <li>✅ Création d’applications métier no-code</li>
+        <li>✅ Structuration de données avec Airtable</li>
+        <li>✅ Création d’assistants IA personnalisés</li>
+        <li>✅ Création de contenus IA (texte, audio, vidéo)</li>
+        <li>✅ Accompagnement à la transformation numérique des PME</li>
+        <li>✅ Documentation et organisation des processus avec Notion</li>
+      </ul>
+    </section>
+
+    <!-- Études de cas (Ordre strict 1 à 5) -->
+    <section id="etudes-de-cas" aria-labelledby="titre-etudes-de-cas">
+      <h2 id="titre-etudes-de-cas">📂 Études de cas</h2>
+      <div class="case-studies-box">
+        <ul class="case-studies-list">
+          <li>
+            <button type="button" class="case-study-link" onclick="openCaseStudy('vdpd')">1. 🚖 Étude de cas – Valdeuropeprestigedriver (Application VTC Premium)</button>
+            <a href="assets/pdfs/2-Etude-de-cas-Valdeuropeprestigedriver.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline">📄 Ouvrir le PDF</a>
+          </li>
+          <li>
+            <button type="button" class="case-study-link" onclick="openCaseStudy('fixit')">2. 🤖 Étude de cas – Fixit-Vinnie</button>
+            <a href="assets/pdfs/3-Etude-de-cas-Fixit-Vinnie.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline">📄 Ouvrir le PDF</a>
+          </li>
+          <li>
+            <button type="button" class="case-study-link" onclick="openCaseStudy('jarvis')">3. 🤖 Étude de cas – Jarvis</button>
+            <a href="assets/pdfs/4-Etude-de-cas-Jarvis.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline">📄 Ouvrir le PDF</a>
+          </li>
+          <li>
+            <button type="button" class="case-study-link" onclick="openCaseStudy('audioguide')">4. 🎧 Étude de cas – Audio-guide VTC</button>
+            <a href="assets/pdfs/5-Etude-de-cas-AudioGuide-VTC.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline">📄 Ouvrir le PDF</a>
+          </li>
+          <li>
+            <button type="button" class="case-study-link" onclick="openCaseStudy('nuages')">5. 🎮 Étude de cas – La Cité des Nuages</button>
+            <a href="assets/pdfs/6-Etude-de-cas-La-Cite-des-Nuages.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline">📄 Ouvrir le PDF</a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" aria-labelledby="titre-contact">
+      <h2 id="titre-contact">📬 Contact</h2>
+      <div class="contact-card">
+        <p>📍 Paimpol - Bretagne</p>
+        <p>📧 <a href="mailto:cuisinetvincent@gmail.com">cuisinetvincent@gmail.com</a></p>
+        <p>📱 <a href="tel:+33601800295">+33601800295</a></p>
+        <p>🌐 <a href="https://www.valdeuropeprestigedriver.fr" target="_blank" rel="noopener noreferrer">https://www.valdeuropeprestigedriver.fr</a></p>
+        <p style="margin-top: 1rem;"><strong>💼 Disponible pour :</strong></p>
+        <ul class="clean-list" style="margin-bottom: 0;">
+          <li>CDI</li>
+          <li>CDD</li>
+          <li>Mission freelance</li>
+          <li>Projet de création d’entreprise</li>
+        </ul>
+      </div>
+    </section>
+
+    <footer>
+      <p>© Vincent CUISINET — Développeur d’applications | Automatisation | IA | No-code / Low-code</p>
+    </footer>
+
+  </main>
+
+  <!-- Modale Étude de Cas -->
+  <div id="case-study-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title" onclick="handleBackdropClick(event)">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h2 id="modal-title">Étude de cas</h2>
+        <button type="button" class="modal-close" onclick="closeCaseStudy()">✕ Fermer</button>
+      </div>
+      <div id="modal-body" class="modal-content"></div>
+    </div>
+  </div>
+
+  <!-- Lightbox plein écran pour agrandir les captures et schémas -->
+  <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+    <img id="lightbox-img" src="" alt="" />
+  </div>
+
+  <script>
+    const CASE_STUDIES = {
+      vdpd: {
+        title: "🚖 Étude de cas – Val d’Europe Prestige Driver (Application VTC Premium)",
+        html: `
+          <h3>📋 Présentation du projet</h3>
+          <p><strong>Val d’Europe Prestige Driver</strong> est une plateforme web dédiée à une activité de transport VTC premium.</p>
+          <p>L’objectif du projet était de concevoir une présence numérique moderne, professionnelle et évolutive afin de mettre en valeur les services proposés, faciliter la relation client et soutenir le développement commercial de l’activité.</p>
+          <p>🌐 <a href="https://www.valdeuropeprestigedriver.fr" target="_blank" rel="noopener noreferrer">https://www.valdeuropeprestigedriver.fr</a></p>
+
+          <h3>🎯 Objectifs</h3>
+          <ul class="clean-list">
+            <li>Présenter les services VTC de manière professionnelle.</li>
+            <li>Offrir une expérience utilisateur fluide et moderne.</li>
+            <li>Renforcer la visibilité de l’activité sur Internet.</li>
+            <li>Faciliter la prise de contact et les réservations.</li>
+            <li>Mettre en place une solution évolutive capable d’intégrer de nouvelles fonctionnalités.</li>
+          </ul>
+
+          <h3>🛠️ Technologies utilisées</h3>
+          <p><strong>Développement &amp; Hébergement :</strong> Lovable, Vercel</p>
+          <p><strong>Base de données &amp; Backend :</strong> Supabase</p>
+          <p><strong>Communication &amp; Marketing :</strong> Brevo, Google Ads</p>
+          <p><strong>Paiement en ligne :</strong> Stripe</p>
+          <p><strong>Intelligence Artificielle &amp; No-Code :</strong> Outils IA générative, Solutions No-Code</p>
+
+          <h3>📷 Captures de l’application</h3>
+          <div class="modal-gallery">
+            <figure class="modal-figure">
+              <figcaption>📷 Capture 1 - Page d’accueil</figcaption>
+              <img src="assets/images/pdf2_img2.jpg" alt="Capture 1 - Page d'accueil Val d'Europe Prestige Driver" onclick="openLightbox(this.src, this.alt)" />
+            </figure>
+            <figure class="modal-figure">
+              <figcaption>📷 Capture 2 - Formulaire de réservation</figcaption>
+              <img src="assets/images/pdf2_img3.jpg" alt="Capture 2 - Formulaire de réservation" onclick="openLightbox(this.src, this.alt)" />
+            </figure>
+            <figure class="modal-figure">
+              <figcaption>📷 Capture 3 - Tableau de bord administrateur</figcaption>
+              <img src="assets/images/pdf2_img4.jpg" alt="Capture 3 - Tableau de bord administrateur" onclick="openLightbox(this.src, this.alt)" />
+            </figure>
+            <figure class="modal-figure">
+              <figcaption>📷 Capture 4 - Gestion des clients</figcaption>
+              <img src="assets/images/pdf2_img5.jpg" alt="Capture 4 - Gestion des clients" onclick="openLightbox(this.src, this.alt)" />
+            </figure>
+            <figure class="modal-figure">
+              <figcaption>📷 Capture 5 - Paiement Stripe</figcaption>
+              <img src="assets/images/pdf2_img6.jpg" alt="Capture 5 - Paiement Stripe" onclick="openLightbox(this.src, this.alt)" />
+            </figure>
+            <figure class="modal-figure">
+              <figcaption>📷 Capture 6 - Campagnes marketing / Brevo</figcaption>
+              <img src="assets/images/pdf2_img7.jpg" alt="Capture 6 - Campagnes marketing / Brevo" onclick="openLightbox(this.src, this.alt)" />
+            </figure>
+            <figure class="modal-figure">
+              <figcaption>📷 Capture 7 - Architecture du projet</figcaption>
+              <img src="assets/images/pdf2_img8.jpg" alt="Capture 7 - Architecture du projet" onclick="openLightbox(this.src, this.alt)" />
+            </figure>
+            <figure class="modal-figure">
+              <figcaption>📷 Espace Conciergeries &amp; Directions d’Hôtel</figcaption>
+              <img src="assets/images/pdf2_img9.jpg" alt="Espace Conciergeries & Directions d'Hôtel" onclick="openLightbox(this.src, this.alt)" />
+            </figure>
+          </div>
+
+          <h3>🏗️ Architecture technique</h3>
+          <p>L’application repose sur une architecture cloud moderne combinant des solutions no-code, des services SaaS spécialisés et des outils de déploiement performants. Cette approche permet de disposer d’une plateforme fiable, évolutive et adaptée aux besoins d’une activité professionnelle de transport VTC.</p>
+          <ul class="clean-list">
+            <li><strong>🎨 Lovable :</strong> Conception et développement de l’interface utilisateur ainsi que des fonctionnalités métier de l’application.</li>
+            <li><strong>🗄️ Supabase :</strong> Gestion de la base de données, authentification des utilisateurs et stockage sécurisé des informations.</li>
+            <li><strong>💳 Stripe :</strong> Traitement des paiements en ligne et sécurisation des transactions.</li>
+            <li><strong>📧 Brevo :</strong> Gestion des communications clients, emails transactionnels et campagnes marketing.</li>
+            <li><strong>📈 Google Ads :</strong> Acquisition de trafic qualifié et développement de la visibilité commerciale.</li>
+            <li><strong>☁️ Vercel :</strong> Déploiement, hébergement et optimisation des performances de l’application.</li>
+          </ul>
+
+          <h3>🎯 Valeur ajoutée &amp; Résultats du projet</h3>
+          <ul class="check-list">
+            <li>✅ Évolutivité de la plateforme &amp; réduction des coûts de maintenance</li>
+            <li>✅ Haute disponibilité du service &amp; paiements sécurisés en ligne</li>
+            <li>✅ Communication client automatisée &amp; déploiement rapide des évolutions</li>
+            <li>✅ Expérience utilisateur optimisée &amp; infrastructure moderne adaptée à une activité professionnelle</li>
+          </ul>
+
+          <h3>📌 Mon rôle dans le projet</h3>
+          <ul class="check-list">
+            <li>✅ L’analyse des besoins</li>
+            <li>✅ La conception de l’application</li>
+            <li>✅ La structuration des données</li>
+            <li>✅ L’intégration des services tiers</li>
+            <li>✅ La gestion du déploiement</li>
+            <li>✅ La mise en place des outils marketing</li>
+            <li>✅ L’optimisation de l’expérience utilisateur</li>
+            <li>✅ Le suivi et l’évolution de la plateforme</li>
+          </ul>
+        `
+      },
+      fixit: {
+        title: "🤖 Étude de cas – Fixit-Vinnie",
+        html: `
+          <h3>📋 Présentation du projet</h3>
+          <p><strong>Fixit-Vinnie</strong> est un blog technique automatisé dédié au dépannage, à la maintenance et aux solutions pratiques pour le grand public.</p>
+          <p>Le projet a été conçu afin de démontrer comment l’intelligence artificielle, l’automatisation et les technologies web modernes peuvent collaborer pour produire, contrôler et publier automatiquement du contenu de qualité.</p>
+          <p>L’objectif est de disposer d’une plateforme capable de générer régulièrement des articles techniques structurés tout en assurant leur cohérence, leur qualité éditoriale et leur référencement.</p>
+          <p>🌐 <a href="https://vinnie.vercel.app" target="_blank" rel="noopener noreferrer">https://vinnie.vercel.app</a></p>
+
+          <h3>🎯 Objectifs du projet</h3>
+          <ul class="clean-list">
+            <li>Automatiser la création de contenus techniques.</li>
+            <li>Mettre en œuvre un processus complet de génération assistée par intelligence artificielle.</li>
+            <li>Garantir la qualité et l’originalité des articles publiés.</li>
+            <li>Développer une plateforme optimisée pour le référencement naturel (SEO).</li>
+            <li>Concevoir une architecture légère, performante et facilement déployable.</li>
+          </ul>
+
+          <h3>🛠️ Technologies utilisées</h3>
+          <ul class="clean-list">
+            <li><strong>Intelligence artificielle :</strong> Google Gemini 2.5 Flash (API REST)</li>
+            <li><strong>Développement :</strong> Python, Requests, Python-dotenv</li>
+            <li><strong>Contrôle qualité :</strong> ArticleControlAgent, Analyse de similarité textuelle, Validation automatique des contenus</li>
+            <li><strong>Frontend :</strong> HTML5, JavaScript Vanilla, Tailwind CSS</li>
+            <li><strong>Médias :</strong> Unsplash API, YouTube Embed, Mixkit, FontAwesome, Lucide Icons, Google Fonts</li>
+            <li><strong>Stockage :</strong> Fichiers JSON</li>
+            <li><strong>Déploiement :</strong> GitHub, Vercel, Synology NAS</li>
+          </ul>
+
+          <h3>🚀 Fonctionnalités principales</h3>
+          <ul class="check-list">
+            <li>✅ Génération automatique d’articles techniques.</li>
+            <li>✅ Contrôle qualité des contenus avant publication.</li>
+            <li>✅ Détection et limitation des doublons.</li>
+            <li>✅ Classification automatique par thématique.</li>
+            <li>✅ Intégration automatique d’illustrations et de médias.</li>
+            <li>✅ Moteur de recherche intégré &amp; filtres par catégorie et niveau de difficulté.</li>
+            <li>✅ Optimisation SEO &amp; déploiement continu via GitHub et Vercel.</li>
+          </ul>
+
+          <h3>📷 Captures &amp; Architecture technique du système</h3>
+          <div class="modal-gallery">
+            <figure class="modal-figure">
+              <figcaption>Page d’accueil Fixit-Vinnie</figcaption>
+              <img src="assets/images/pdf3_img2.jpg" alt="Page d'accueil Fixit-Vinnie" onclick="openLightbox(this.src, this.alt)" />
+            </figure>
+            <figure class="modal-figure">
+              <figcaption>Protocole de dépannage pas-à-pas assisté par IA</figcaption>
+              <img src="assets/images/pdf3_img3.jpg" alt="Protocole de dépannage Fixit-Vinnie" onclick="openLightbox(this.src, this.alt)" />
+            </figure>
+            <figure class="modal-figure">
+              <figcaption>Outillage requis &amp; Étapes détaillées</figcaption>
+              <img src="assets/images/pdf3_img4.jpg" alt="Outillage et étapes Fixit-Vinnie" onclick="openLightbox(this.src, this.alt)" />
+            </figure>
+            <figure class="modal-figure">
+              <figcaption>Workflow de génération automatique d’articles (Automatisation, IA &amp; Déploiement Continu)</figcaption>
+              <img src="assets/images/pdf3_img7.jpg" alt="Workflow de génération automatique d'articles Fixit-Vinnie" onclick="openLightbox(this.src, this.alt)" />
+            </figure>
+            <figure class="modal-figure">
+              <figcaption>Architecture technique du projet Fixit-Vinnie</figcaption>
+              <img src="assets/images/pdf3_img8.jpg" alt="Architecture technique du projet Fixit-Vinnie" onclick="openLightbox(this.src, this.alt)" />
+            </figure>
+          </div>
+
+          <h3>📌 Mon rôle dans le projet</h3>
+          <ul class="check-list">
+            <li>✅ La conception globale de l’architecture.</li>
+            <li>✅ La définition des workflows de génération de contenu.</li>
+            <li>✅ L’intégration des services d’intelligence artificielle.</li>
+            <li>✅ Le développement et les tests des scripts d’automatisation.</li>
+            <li>✅ Le paramétrage du déploiement sur GitHub et Vercel.</li>
+            <li>✅ Le contrôle de la qualité éditoriale.</li>
+            <li>✅ L’amélioration continue du système de publication et la maintenance du projet.</li>
+          </ul>
+        `
+      },
+      jarvis: {
+        title: "🤖 Étude de cas – Jarvis",
+        html: `
+          <p><strong>Contribution Open Source – Personnalisation et évolution d’un assistant IA multimodal</strong></p>
+
+          <div class="modal-gallery">
+            <figure class="modal-figure">
+              <figcaption>Interface J.A.R.V.I.S</figcaption>
+              <img src="assets/images/pdf4_img1.jpg" alt="Interface J.A.R.V.I.S" onclick="openLightbox(this.src, this.alt)" />
+            </figure>
+            <figure class="modal-figure">
+              <figcaption>Architecture du système JARVIS — Système Multimodal, Orchestration IA &amp; Automatisation</figcaption>
+              <img src="assets/images/pdf4_img2.jpg" alt="Architecture du système JARVIS" onclick="openLightbox(this.src, this.alt)" />
+            </figure>
+          </div>
+
+          <h3>📋 Présentation du projet</h3>
+          <p>Jarvis est un assistant IA multimodal open source que j’ai personnalisé et enrichi afin de répondre à mes besoins en automatisation, gestion de projets, interaction vocale et orchestration de plusieurs modèles d’intelligence artificielle.</p>
+          <p>Mon travail porte principalement sur l’évolution fonctionnelle du système, l’intégration de nouveaux services, l’amélioration des workflows et l’expérimentation de nouveaux usages grâce à l’environnement Antigravity.</p>
+
+          <h3>⚠️ Nature du projet</h3>
+          <p>Jarvis est un projet open source. Je ne suis pas le créateur initial du projet, mais je participe à son évolution à travers la personnalisation, l’intégration de nouveaux services, l’expérimentation de fonctionnalités et l’amélioration continue de son utilisation au quotidien.</p>
+
+          <h3>🛠️ Ma contribution</h3>
+          <ul class="check-list">
+            <li>✅ Personnalisation de l’assistant IA</li>
+            <li>✅ Intégration de nouveaux services et outils</li>
+            <li>✅ Expérimentation et amélioration des workflows</li>
+            <li>✅ Tests de différents modèles IA (Gemini, Claude, GPT)</li>
+            <li>✅ Développement de scénarios d’automatisation</li>
+            <li>✅ Utilisation d’Antigravity pour faire évoluer les fonctionnalités</li>
+            <li>✅ Validation et optimisation de l’expérience utilisateur</li>
+            <li>✅ Veille technologique et expérimentation IA</li>
+          </ul>
+        `
+      },
+      audioguide: {
+        title: "🎧 Étude de cas – Audio-Guide VTC",
+        html: `
+          <p><strong>🚧 Projet en cours de développement avancé — Version actuelle : Prototype fonctionnel</strong></p>
+
+          <h3>📋 Présentation du projet</h3>
+          <p>L’Audio-Guide VTC est une application mobile conçue pour enrichir l’expérience des passagers durant leurs trajets en VTC.</p>
+          <p>L’objectif est de transformer un trajet classique en une expérience immersive grâce à des capsules audio culturelles et touristiques déclenchées automatiquement en fonction de la position du véhicule.</p>
+          <p>Le projet est particulièrement adapté aux chauffeurs VTC souhaitant proposer un service premium à leurs clients, notamment sur des trajets touristiques ou des transferts vers des lieux emblématiques.</p>
+
+          <h3>🎯 Objectifs du projet</h3>
+          <ul class="check-list">
+            <li>✅ Valoriser le service proposé par les chauffeurs VTC</li>
+            <li>✅ Améliorer l’expérience passager</li>
+            <li>✅ Automatiser la diffusion de contenus touristiques</li>
+            <li>✅ Créer un guide touristique embarqué sans intervention du chauffeur</li>
+            <li>✅ Développer une solution innovante pour le secteur du transport de personnes</li>
+          </ul>
+
+          <h3>🛠️ Technologies utilisées</h3>
+          <ul class="clean-list">
+            <li><strong>Développement mobile :</strong> React Native, Expo SDK, Expo Router, TypeScript</li>
+            <li><strong>Cartographie &amp; Navigation :</strong> Leaflet.js, OpenStreetMap, Google Maps SDK, React Native Maps</li>
+            <li><strong>Géolocalisation :</strong> Expo Location, Geofencing, Algorithme Haversine</li>
+            <li><strong>Synthèse vocale :</strong> Expo Speech, Synthèse vocale française, Préparation à l’intégration ElevenLabs</li>
+            <li><strong>Backend &amp; Données :</strong> Supabase, PostgreSQL, AsyncStorage</li>
+            <li><strong>Intelligence artificielle :</strong> Gemini, Mistral, JARVIS</li>
+            <li><strong>Déploiement :</strong> Expo EAS, Ngrok, Android APK</li>
+          </ul>
+
+          <h3>🚀 Fonctionnalités opérationnelles</h3>
+          <ul class="check-list">
+            <li>✅ <strong>Géolocalisation temps réel :</strong> détection automatique du GPS, suivi haute précision de la position du véhicule, calcul dynamique des distances avec les points d’intérêt.</li>
+            <li>✅ <strong>Carte interactive embarquée :</strong> affichage temps réel du véhicule, des points d’intérêt touristiques, zones de déclenchement géographiques et déclenchement manuel des commentaires.</li>
+            <li>✅ <strong>Commentaires audio automatisés :</strong> déclenchement automatique à l’approche d’un lieu, lecture par synthèse vocale, gestion anti-répétition et arrêt manuel.</li>
+            <li>✅ <strong>Couverture nationale :</strong> détection automatique des monuments environnants, exploitation des données Wikipédia et Wikidata, chargement dynamique lors du déplacement.</li>
+            <li>✅ <strong>Tableau de bord chauffeur :</strong> affichage du statut GPS, de la prochaine étape, du nombre de points d’intérêt à proximité et gestion du mode actif.</li>
+          </ul>
+
+          <h3>👨‍💻 Mon rôle dans le projet</h3>
+          <ul class="check-list">
+            <li>✅ Conception fonctionnelle de la solution &amp; définition de l’expérience utilisateur</li>
+            <li>✅ Développement du prototype &amp; intégration des technologies de géolocalisation</li>
+            <li>✅ Développement des mécanismes de déclenchement automatique</li>
+            <li>✅ Tests terrain en conditions réelles &amp; conception des scénarios touristiques</li>
+            <li>✅ Développement en partenariat avec mon frère</li>
+          </ul>
+        `
+      },
+      nuages: {
+        title: "🎮 Étude de cas – La Cité des Nuages (La Cité dans les Nuages)",
+        html: `
+          <p><strong>🚧 Projet familial en cours de développement</strong></p>
+
+          <h3>📋 Présentation du projet</h3>
+          <p><strong>La Cité dans les Nuages</strong> est un jeu de plateformes développé sur Roblox dans le cadre d’un projet familial réalisé avec mes enfants.</p>
+          <p>Le concept repose sur une progression à travers différents niveaux composés de parcours et d’obstacles. Les <strong>24 premiers niveaux sont actuellement réalisés</strong> et le projet continue d’évoluer avec la conception de nouveaux niveaux.</p>
+          <p>Ce projet me permet également d’explorer la création d’univers interactifs, la logique de gameplay et le développement dans l’environnement Roblox.</p>
+
+          <h3>📷 Aperçus du jeu et des scripts Luau dans Roblox Studio</h3>
+          <div class="modal-gallery">
+            <figure class="modal-figure">
+              <figcaption>Progression en jeu — Stage 21</figcaption>
+              <img src="assets/images/pdf6_img1.jpg" alt="La Cité dans les Nuages - Stage 21" onclick="openLightbox(this.src, this.alt)" />
+            </figure>
+            <figure class="modal-figure">
+              <figcaption>Aperçu du jeu en fonctionnement dans Roblox Studio</figcaption>
+              <img src="assets/images/pdf6_img2.jpg" alt="Aperçu du jeu en fonctionnement dans Roblox Studio" onclick="openLightbox(this.src, this.alt)" />
+            </figure>
+            <figure class="modal-figure">
+              <figcaption>Développement et adaptation des scripts Luau dans Roblox Studio</figcaption>
+              <img src="assets/images/pdf6_img3.jpg" alt="Script Luau dans Roblox Studio" onclick="openLightbox(this.src, this.alt)" />
+            </figure>
+          </div>
+
+          <h3>🎯 Objectifs du projet</h3>
+          <ul class="check-list">
+            <li>✅ Concevoir un jeu de plateformes accessible et progressif</li>
+            <li>✅ Imaginer et construire différents niveaux et obstacles</li>
+            <li>✅ Découvrir la logique de création d’un jeu dans Roblox Studio</li>
+            <li>✅ Développer progressivement les mécaniques de gameplay</li>
+            <li>✅ Expérimenter la conception d’univers 3D interactifs</li>
+            <li>✅ Partager un projet créatif et technique en famille</li>
+          </ul>
+
+          <h3>🛠️ Technologies et outils utilisés</h3>
+          <ul class="clean-list">
+            <li><strong>Roblox Studio :</strong> Conception et construction des niveaux, configuration de l’environnement de jeu, tests du gameplay, création et modification des scripts.</li>
+            <li><strong>Luau :</strong> Programmation de la logique du jeu, gestion du système de niveaux, synchronisation de l’interface utilisateur, gestion du compteur de pièces.</li>
+          </ul>
+
+          <h3>🚀 État actuel du projet</h3>
+          <ul class="check-list">
+            <li>✅ 24 niveaux déjà conçus et fonctionnels</li>
+            <li>✅ Parcours de plateformes et obstacles jouables</li>
+            <li>✅ Système de progression par niveaux</li>
+            <li>✅ Compteur de pièces intégré à l’interface</li>
+            <li>✅ Interface joueur avec affichage du niveau en cours</li>
+            <li>✅ Scripts Luau pour gérer et synchroniser certains éléments du jeu</li>
+            <li>✅ Tests directement réalisés dans Roblox Studio</li>
+          </ul>
+        `
+      }
+    };
+
+    function openCaseStudy(key) {
+      const data = CASE_STUDIES[key];
+      if (!data) return;
+      document.getElementById('modal-title').textContent = data.title;
+      document.getElementById('modal-body').innerHTML = data.html;
+      document.getElementById('case-study-modal').classList.add('active');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeCaseStudy() {
+      document.getElementById('case-study-modal').classList.remove('active');
+      document.body.style.overflow = '';
+    }
+
+    function handleBackdropClick(e) {
+      if (e.target.id === 'case-study-modal') {
+        closeCaseStudy();
+      }
+    }
+
+    function openLightbox(src, alt) {
+      const lb = document.getElementById('lightbox');
+      const img = document.getElementById('lightbox-img');
+      img.src = src;
+      img.alt = alt || '';
+      lb.classList.add('active');
+    }
+
+    function closeLightbox() {
+      document.getElementById('lightbox').classList.remove('active');
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        if (document.getElementById('lightbox').classList.contains('active')) {
+          closeLightbox();
+        } else {
+          closeCaseStudy();
+        }
+      }
+    });
+  </script>
+</body>
+</html>

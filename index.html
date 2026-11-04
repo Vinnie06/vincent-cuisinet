@@ -6,7 +6,7 @@
   <title>Vincent CUISINET — Développeur d’applications | Automatisation | IA | No-code / Low-code</title>
   <meta name="description" content="Portfolio professionnel de Vincent CUISINET (Paimpol, Bretagne) — En reconversion après 25 ans en maintenance industrielle vers le développement d’applications, l’automatisation, l’IA et le No-Code / Low-Code. Découvrez mes projets : Val d'Europe Prestige Driver, Fixit-Vinnie, Jarvis, Audio-guide VTC et La Cité des Nuages." />
   <meta name="author" content="Vincent CUISINET" />
-  <meta name="robots" content="index, follow" />
+  <meta name="robots" content="noindex, nofollow, noarchive" />
 
   <!-- Open Graph / LinkedIn / Partage -->
   <meta property="og:type" content="website" />
@@ -598,9 +598,101 @@
         padding: 1.25rem 1rem 1.75rem;
       }
     }
+
+    /* Écran d'accès privé (Protection par lien d'invitation) */
+    .access-gate {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1.5rem;
+      background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+      color: #f8fafc;
+    }
+
+    .access-card {
+      background: #ffffff;
+      color: var(--text-main);
+      width: 100%;
+      max-width: 460px;
+      border-radius: 16px;
+      padding: 2.25rem 2rem;
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.45);
+      text-align: center;
+    }
+
+    .access-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 56px;
+      height: 56px;
+      border-radius: 14px;
+      background: var(--accent-soft);
+      color: var(--accent-dark);
+      font-size: 1.6rem;
+      margin-bottom: 1rem;
+    }
+
+    .access-card h1 {
+      font-size: 1.45rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .access-card p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      margin-bottom: 1.35rem;
+    }
+
+    .access-form {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    .access-input {
+      width: 100%;
+      padding: 0.75rem 1rem;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-size: 1rem;
+      text-align: center;
+      outline: none;
+    }
+
+    .access-input:focus {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px var(--accent-soft);
+    }
+
+    .access-error {
+      color: #dc2626;
+      font-size: 0.88rem;
+      font-weight: 600;
+      display: none;
+      margin-top: 0.35rem;
+    }
   </style>
 </head>
 <body>
+
+  <!-- Écran de protection : affiché uniquement si le visiteur n'utilise pas le lien d'invitation -->
+  <div id="access-gate" class="access-gate">
+    <div class="access-card">
+      <div class="access-badge">🔒</div>
+      <h1>Portfolio Privé — Vincent CUISINET</h1>
+      <p>Ce portfolio professionnel n’est pas en accès libre. Veuillez utiliser le <strong>lien d’invitation complet</strong> qui vous a été transmis ou saisir le code d’accès ci-dessous.</p>
+      <form class="access-form" onsubmit="handleManualUnlock(event)">
+        <input type="password" id="access-code-input" class="access-input" placeholder="Code d’accès figurant dans le lien" autocomplete="off" required />
+        <button type="submit" class="btn btn-primary" style="justify-content: center; width: 100%;">Accéder au portfolio</button>
+        <div id="access-error" class="access-error">Code d’accès invalide. Veuillez utiliser le lien d’envoi complet.</div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Contenu protégé du portfolio -->
+  <div id="protected-portfolio" style="display: none;">
 
   <!-- Navigation principale -->
   <header class="topbar">
@@ -929,6 +1021,8 @@
     </footer>
 
   </main>
+
+  </div><!-- Fin #protected-portfolio -->
 
   <!-- Modale Étude de Cas -->
   <div id="case-study-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title" onclick="handleBackdropClick(event)">
@@ -1298,6 +1392,57 @@
         }
       }
     });
+
+    // ════════════════════════════════════════════════════════════════
+    // PROTECTION PAR LIEN D'INVITATION (?acces=recruteur2026)
+    // ════════════════════════════════════════════════════════════════
+    const ACCESS_STORAGE_KEY = 'vc_portfolio_authorized_v1';
+    // Empreinte encodée du code d'accès ("recruteur2026")
+    const EXPECTED_TOKEN_B64 = 'cmVjcnV0ZXVyMjAyNg==';
+
+    function checkCodeValid(candidate) {
+      if (!candidate) return false;
+      try {
+        return btoa(candidate.trim().toLowerCase()) === EXPECTED_TOKEN_B64;
+      } catch (e) {
+        return false;
+      }
+    }
+
+    function unlockPortfolio() {
+      const gate = document.getElementById('access-gate');
+      const content = document.getElementById('protected-portfolio');
+      if (gate) gate.style.display = 'none';
+      if (content) content.style.display = 'block';
+      try {
+        sessionStorage.setItem(ACCESS_STORAGE_KEY, '1');
+      } catch (e) {}
+    }
+
+    function handleManualUnlock(e) {
+      e.preventDefault();
+      const input = document.getElementById('access-code-input');
+      const err = document.getElementById('access-error');
+      if (checkCodeValid(input.value)) {
+        if (err) err.style.display = 'none';
+        unlockPortfolio();
+      } else {
+        if (err) err.style.display = 'block';
+      }
+    }
+
+    (function initAccessControl() {
+      const params = new URLSearchParams(window.location.search);
+      const urlToken = params.get('acces') || params.get('key') || params.get('token');
+      let alreadyAuthorized = false;
+      try {
+        alreadyAuthorized = sessionStorage.getItem(ACCESS_STORAGE_KEY) === '1';
+      } catch (e) {}
+
+      if (checkCodeValid(urlToken) || alreadyAuthorized) {
+        unlockPortfolio();
+      }
+    })();
   </script>
 </body>
 </html>
